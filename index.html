@@ -3,9 +3,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bay Cleaning Services</title>
+    <title>Bay Cleaning Services | Professional Cleaning Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
 </head>
-<body>
-    <h1>Welcome to Bay Cleaning Services</h1>
+<body data-theme="light">
+    <header>
+        <div class="header-inner">
+            <a href="#home" class="brand">
+                <span class="brand-icon"><img src="logo.jpg" alt="Bay Cleaning Services logo" width="52" height="52"></span>
+                <span class="brand-text"><span class="accent">Bay</span> Cleaning <span class="highlight">Services</span></span>
+            </a>
+            <div class="header-actions">
+                <button class="theme-toggle" type="button" aria-label="Activate dark mode" aria-pressed="false">
+                    <span class="theme-toggle__icon sun-icon" aria-hidden="true">☀</span>
+                    <span class="theme-toggle__icon moon-icon" aria-hidden="true">🌙</span>
+                    <span class="theme-toggle__label">Dark mode</span>
+                </button>
+                <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+                    <span class="menu-toggle__icon" aria-hidden="true"></span>
+                </button>
+            </div>
+            <nav id="primary-navigation" aria-label="Primary navigation">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content reveal">
+                    <h1>Bay Cleaning Services</h1>
+                    <p>Private cleans. End of Tennancy. Commercial and holiday rental change overs.</p>
+                    <a href="#contact" class="btn">Get a Quote</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2 class="section-title reveal">About Us</h2>
+                <div class="about">
+                    <article class="card reveal">
+                        <h3>Your Trusted Cleaning Partner</h3>
+                        <p>Bay Cleaning Services has spent the past decade refining a client-first approach to residential and commercial cleaning. We focus on consistency, reliability, and transparent communication so you always know your space is in safe hands.</p>
+                        <p>Our specialists are fully trained in eco-conscious techniques that protect both your surfaces and the planet. From ongoing maintenance to deep-clean projects, we tailor every visit to match your schedule and priorities.</p>
+                        <p>We pride ourselves on exceeding expectations through meticulous attention to detail, friendly service, and flexible solutions that grow with your needs.</p>
+                    </article>
+                    <div class="about-media reveal">
+                        <img src="Cleaning-Glass.jpg" alt="Bay Cleaning Services team preparing supplies" style="max-height: 500px;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services">
+            <div class="container">
+                <h2 class="section-title reveal">Our Services</h2>
+                <div class="articles-grid">
+                    <article class="article-card reveal">
+                        <img src="Residential-Cleaning.avif" alt="Residential Cleaning">
+                        <h3>Private Cleaning</h3>
+                        <p>These are regular or one-off cleaning services for private homes. They typically include vacuuming, dusting, mopping, kitchen and bathroom cleaning, and general tidying. The goal is to maintain a clean and comfortable living space for homeowners or tenants.</p>
+                    </article>
+                    <article class="article-card reveal">
+                        <img src="Commercial-Cleaning.avif" alt="Commercial Cleaning">
+                        <h3>Commercial Cleaning</h3>
+                        <p>These services are designed for business premises such as offices, shops, or small commercial buildings. They may include dusting, sanitizing desks and workstations, cleaning restrooms, emptying bins, and maintaining a hygienic workspace. Frequency can vary from daily to weekly depending on the client’s needs.</p>
+                    </article>
+                    <article class="article-card reveal">
+                        <img src="cleaning-services.webp" alt="Specialty Services">
+                        <h3>Holiday Rental Changeovers</h3>
+                        <p>This service focuses on preparing short-term rental properties (like Airbnb or holiday cottages) between guest stays. It involves cleaning all rooms, changing bedding and towels, restocking essentials (toiletries, coffee, etc.), and checking that everything is guest-ready. Speed and attention to detail are key to maintaining guest satisfaction and good reviews.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2 class="section-title reveal">Contact Us</h2>
+                <div class="contact">
+                    <div class="contact-info reveal">
+                        <h3>Get In Touch</h3>
+                        <div class="contact-block reveal">
+                            <strong>📧</strong>
+                            <div>
+                                <h4>Email</h4>
+                                <p>baycleaninguk@yahoo.com</p>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/+4407703605682"><div class="contact-block reveal">
+                            <strong>📞</strong>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p><u>Click Here to Open WhatsApp</u></p>
+                            </div>
+                        </div></a>
+                        <!-- <div class="contact-block reveal">
+                            <strong>📍</strong>
+                            <div>
+                                <h4>Address</h4>
+                                <p>123 Bay Street, Bay City, BC1 2DE</p>
+                            </div>
+                        </div> -->
+                    </div>
+                    <!-- <form action="#" method="post" class="reveal reveal--quick" data-reveal-delay="120">
+                        <h3>Send a Message</h3>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form> -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Bay Cleaning Services. All rights reserved.</p>
+            <p>Professional cleaning solutions for homes and businesses.</p>
+        </div>
+    </footer>
 </body>
 </html>
